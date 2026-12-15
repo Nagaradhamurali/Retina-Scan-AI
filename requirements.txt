@@ -1,0 +1,21 @@
+# Core ML / Vision
+torch
+torchvision
+Pillow
+numpy
+opencv-python-headless
+
+# Web Framework
+flask
+flask-login
+flask-limiter
+
+# Security / Auth
+bcrypt
+
+# PDF / Report Generation
+reportlab
+
+# Utilities
+python-dotenv
+matplotlib
